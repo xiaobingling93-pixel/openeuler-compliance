@@ -5795,13 +5795,13 @@ Software Licenses:
     identifier: TU-Berlin-2.0
     fsfApproved: 'N'
     osiApproved: 'N'
-    oeApproved: 'N'
+    oeApproved: 'Y'
     ohApproved: 'N'
     lowRisk: 'N'
     black: 'N'
     blackReason: ''
     exception: 'N'
-    review: 'N'
+    review: 'Y'
   - alias:
     - Upstream Compatibility License v1.0
     identifier: UCL-1.0
